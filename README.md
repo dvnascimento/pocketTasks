@@ -42,6 +42,11 @@ Navigate to the project directory:
 cd pocketTasks
 ```
 
+Install the dependencies:
+```bash
+pip install -r requirements.txt
+```
+
 Run the application:
 
 ```bash

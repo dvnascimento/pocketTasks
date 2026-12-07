@@ -35,6 +35,15 @@ def addTask():
 
 def listTasks():
     exit = str
+    choices = questionary.select(
+        'Escolha o que quer listar:',
+        choices=[
+            questionary.Choice(title='Todas', value=0),
+            questionary.Choice(title='Concluídas', value=True),
+            questionary.Choice(title='Não concluídas', value=False)
+            ],
+
+    ).ask()
     while exit:
         for task in data:
             print(f'Nome: {task['name']} | Estado: {'Feito' if task['completed'] else 'Pendente'}')

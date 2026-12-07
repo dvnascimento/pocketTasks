@@ -18,6 +18,10 @@ It allows users to organize everyday tasks through an interactive terminal inter
 - Remove tasks
 - Interactive command-line interface
 
+<img width="266" height="330" alt="image" src="https://github.com/user-attachments/assets/9f5dbd56-1be5-4a7d-a6e3-8a6440131684" />
+
+
+
 ## 🛠️ Built With
 
 - Python
@@ -40,6 +44,11 @@ Navigate to the project directory:
 
 ```bash
 cd pocketTasks
+```
+
+Install the dependencies:
+```bash
+pip install -r requirements.txt
 ```
 
 Run the application:

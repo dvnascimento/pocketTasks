@@ -44,9 +44,18 @@ def listTasks():
             ],
 
     ).ask()
+
     while exit:
         for task in data:
-            print(f'Nome: {task['name']} | Estado: {'Feito' if task['completed'] else 'Pendente'}')
+            if choices:
+                if task['completed']:
+                    print(f'Nome: {task['name']} | Estado: {'Feito' if task['completed'] else 'Pendente'}')
+            elif not choices:
+                if not task['completed']:
+                    print(f'Nome: {task['name']} | Estado: {'Feito' if task['completed'] else 'Pendente'}')
+            else:
+                print(f'Nome: {task['name']} | Estado: {'Feito' if task['completed'] else 'Pendente'}')
+
         exit = input('\nPressione enter para voltar...')
 
 def finishTask():
